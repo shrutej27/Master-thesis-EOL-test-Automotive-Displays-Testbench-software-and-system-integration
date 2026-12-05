@@ -91,11 +91,9 @@ The thesis reports a reduction of the total cycle time from **1862 s to approxim
 
 The system architecture shows how the external PLC, the DUT, and the measurement hardware are connected to the IPC-based EOL application.
 
-![Software architecture of the EOL system](system-architechture-Hardware.png)
+![Hardware architecture of the EOL test station](System-architechture-Hardware.png)
 
-
-
-*Figure 1 – Architecture of the EOL application and its hardware interfaces (PLC over TCP, CAN/UDS to ECU, serial IR sensor, VISA colorimeter).*
+*Figure 1 – Hardware architecture: the Industrial PC with the new software, the Optris IR sensor and temperature probe (USB-Serial), the Vector CAN-FD interface to the display, the wing cameras, and the 24 V power supply.*
 
 ---
 
@@ -104,6 +102,8 @@ The system architecture shows how the external PLC, the DUT, and the measurement
 The application follows a **four-layer design**. Each layer depends only on the layer below it, which keeps hardware details out of the test logic.
 
 ![Software architecture of the EOL system](software_architecture.svg)
+
+*Figure 2 – Software architecture of the EOL application and its hardware interfaces (PLC over TCP, CAN/UDS to ECU, serial IR sensor, VISA colorimeter).*
 
 | Layer | Modules (`src/`) | Responsibility |
 |---|---|---|
@@ -128,7 +128,7 @@ The UML class diagram shows the core classes, their main attributes and methods,
 
 ![UML class diagram](uml_class_diagram_replica.svg)
 
-*Figure 2 – Core classes and relationships.*
+*Figure 3 – Core classes and relationships.*
 
 Key classes:
 
@@ -147,7 +147,7 @@ The sequence diagram shows the happy path of the `COM203` EOL test, from the PLC
 
 ![Sequence diagram of the COM203 EOL test](sequence_diagram_replica.svg)
 
-*Figure 3 – Sequence of the COM203 EOL test (happy path).*
+*Figure 4 – Sequence of the COM203 EOL test (happy path).*
 
 Summary of the happy path:
 
