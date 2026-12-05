@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10.00 -6.00 1620.00 1071.00" width="1620" height="1071">
+<rect x="10.00" y="-6.00" width="1620.00" height="1071.00" fill="#ffffff"/>
+<text x="40.00" y="48.70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start" ><tspan x="40.00" dy="0">Software Architecture - EOL Test cMS Display  </tspan></text>
+<text x="40.00" y="73.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#495057" text-anchor="start" ><tspan x="40.00" dy="0">Module-level components and import/call dependencies</tspan></text>
+<rect x="40.00" y="100.00" width="1560.00" height="150.00" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="48.00" y="119.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#495057" text-anchor="start" ><tspan x="48.00" dy="0">Interface layer (PLC protocol + entry point)</tspan></text>
+<rect x="40.00" y="275.00" width="1560.00" height="150.00" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="48.00" y="294.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#495057" text-anchor="start" ><tspan x="48.00" dy="0">Application / orchestration layer</tspan></text>
+<rect x="40.00" y="450.00" width="1560.00" height="110.00" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="48.00" y="469.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#495057" text-anchor="start" ><tspan x="48.00" dy="0">Domain facade</tspan></text>
+<rect x="40.00" y="585.00" width="1560.00" height="115.00" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="48.00" y="604.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#495057" text-anchor="start" ><tspan x="48.00" dy="0">Infrastructure</tspan></text>
+<rect x="40.00" y="725.00" width="1560.00" height="170.00" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="48.00" y="744.95" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start" ><tspan x="48.00" dy="0">Device drivers</tspan></text>
+<rect x="40.00" y="920.00" width="1560.00" height="115.00" fill="none" stroke="#868e96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="48.00" y="939.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#495057" text-anchor="start" ><tspan x="48.00" dy="0">Cross-cutting &amp; external </tspan></text>
+<rect x="70.00" y="150.00" width="200.00" height="80.00" rx="9.60" fill="#eeeeee" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="170.00" y="169.20" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" ><tspan x="170.00" dy="0">PLC (external)</tspan><tspan x="170.00" dy="20.00">TCP 10.34.195.235:5006</tspan></text>
+<rect x="320.00" y="150.00" width="340.00" height="80.00" rx="9.60" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="490.00" y="167.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="490.00" dy="0">plc_communication.PlcServer</tspan><tspan x="490.00" dy="17.50">SOT;Cmd;...;EOT, ACK/NAK, status loop</tspan></text>
+<rect x="710.00" y="150.00" width="260.00" height="80.00" rx="9.60" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="840.00" y="167.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="840.00" dy="0">PlcProtocol</tspan><tspan x="840.00" dy="17.50">create / parse / validate COM0</tspan></text>
+<rect x="1010.00" y="150.00" width="540.00" height="80.00" rx="9.60" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1280.00" y="167.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="1280.00" dy="0">main.py</tspan><tspan x="1280.00" dy="17.50">CLI entry: builds PlcServer + AutoMeasurementSystem</tspan><tspan x="1280.00" dy="17.50">(--standalone -&gt; run_standalone)</tspan></text>
+<rect x="70.00" y="305.00" width="480.00" height="45.00" rx="5.40" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="310.00" y="323.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="310.00" dy="0">auto_measurment_system.AutoMeasurementSystem</tspan><tspan x="310.00" dy="17.50">owns state; COM200-203 handlers; tolerance &amp; gamma/PWM</tspan></text>
+<rect x="600.00" y="305.00" width="500.00" height="95.00" rx="11.40" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="850.00" y="322.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="850.00" dy="0">states.py (State pattern)</tspan><tspan x="850.00" dy="17.50">Idle, IVD, MeasuringTemp, Connecting,</tspan><tspan x="850.00" dy="17.50">ColorTesting, StripeImage, Error</tspan></text>
+<rect x="300.00" y="480.00" width="800.00" height="60.00" rx="7.20" fill="#fff3bf" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="700.00" y="497.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="700.00" dy="0">dut.DUT (facade)</tspan><tspan x="700.00" dy="17.50">unlock_ecu, start/stop_persistent_tester, start_test_image, measure_*</tspan></text>
+<rect x="300.00" y="615.00" width="360.00" height="55.00" rx="6.60" fill="#fff3bf" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480.00" y="632.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="480.00" dy="0">MeasurementInfrastructure (ABC)</tspan></text>
+<rect x="740.00" y="615.00" width="360.00" height="55.00" rx="6.60" fill="#fff3bf" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="920.00" y="632.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="920.00" dy="0">MeasurementSystem</tspan><tspan x="920.00" dy="17.50">device lifecycle, save_to_csv</tspan></text>
+<rect x="70.00" y="765.00" width="260.00" height="100.00" rx="12.00" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="200.00" y="782.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="200.00" dy="0">can_device.CanBusDevice</tspan><tspan x="200.00" dy="17.50">python-can, DBC, side detect</tspan></text>
+<rect x="350.00" y="765.00" width="300.00" height="100.00" rx="12.00" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="500.00" y="782.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="500.00" dy="0">uds_.UdsClientDevice</tspan><tspan x="500.00" dy="17.50">udsoncan + isotp, IVD codec</tspan></text>
+<rect x="670.00" y="765.00" width="260.00" height="100.00" rx="12.00" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="800.00" y="782.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="800.00" dy="0">temperature_sensor</tspan><tspan x="800.00" dy="17.50">TemperatureSensor (COM5, 9600)</tspan></text>
+<rect x="950.00" y="765.00" width="260.00" height="100.00" rx="12.00" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1080.00" y="782.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="1080.00" dy="0">prometheus_device</tspan><tspan x="1080.00" dy="17.50">PrometheusDevice (pyvisa)</tspan></text>
+<rect x="1230.00" y="765.00" width="330.00" height="100.00" rx="12.00" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="1395.00" y="782.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="1395.00" dy="0">flicker.MeasurementCollector</tspan><tspan x="1395.00" dy="17.50">standalone helper (dashed)</tspan></text>
+<rect x="70.00" y="950.00" width="260.00" height="60.00" rx="7.20" fill="#eeeeee" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="200.00" y="967.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="200.00" dy="0">config.py</tspan><tspan x="200.00" dy="17.50">constants &amp; defaults</tspan></text>
+<rect x="350.00" y="950.00" width="300.00" height="60.00" rx="7.20" fill="#eeeeee" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="500.00" y="967.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="500.00" dy="0">logging_config.get_logger</tspan></text>
+<rect x="670.00" y="950.00" width="260.00" height="60.00" rx="7.20" fill="#eeeeee" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="800.00" y="967.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="800.00" dy="0">can_algo.py (ctypes)</tspan><tspan x="800.00" dy="17.50">config/*.dll security keys</tspan></text>
+<rect x="950.00" y="950.00" width="610.00" height="60.00" rx="7.20" fill="#eeeeee" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1255.00" y="967.30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle" ><tspan x="1255.00" dy="0">Hardware: CAN bus, DUT ECU (UDS), Prometheus/DMM, temperature sensor</tspan></text>
+<path d="M270.00 190.00 L320.00 190.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M305.50 183.24 L320.00 190.00 M305.50 196.76 L320.00 190.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="282.00" y="130.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="282.00" dy="0">TCP frames</tspan></text>
+<path d="M660.00 190.00 L710.00 190.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M695.50 183.24 L710.00 190.00 M695.50 196.76 L710.00 190.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="664.00" y="130.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="664.00" dy="0">parse / build</tspan></text>
+<path d="M1010.00 230.00 L1010.00 260.00 L500.00 260.00 L500.00 305.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M506.76 290.50 L500.00 305.00 M493.24 290.50 L500.00 305.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="700.00" y="252.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="700.00" dy="0">run() / run_standalone()</tspan></text>
+<path d="M490.00 230.00 L420.00 305.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M434.84 299.01 L420.00 305.00 M424.95 289.79 L420.00 305.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="440.00" y="257.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="440.00" dy="0">register_command_handler</tspan></text>
+<path d="M550.00 352.50 L600.00 352.50" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M585.50 345.74 L600.00 352.50 M585.50 359.26 L600.00 352.50" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="520.00" y="292.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="520.00" dy="0">transition_to(state)</tspan></text>
+<path d="M850.00 400.00 L700.00 480.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M715.98 479.14 L700.00 480.00 M709.61 467.21 L700.00 480.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="720.00" y="432.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="720.00" dy="0">dut.*</tspan></text>
+<path d="M310.00 400.00 L300.00 480.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M308.51 466.45 L300.00 480.00 M295.09 464.77 L300.00 480.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="90.00" y="432.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="90.00" dy="0">dut.*</tspan></text>
+<path d="M450.00 540.00 L450.00 615.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M456.76 600.50 L450.00 615.00 M443.24 600.50 L450.00 615.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="458.00" y="577.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="458.00" dy="0">devices</tspan></text>
+<path d="M740.00 642.00 L660.00 642.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<polygon points="660.00,642.00 676.00,634.00 676.00,650.00" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="1"/>
+<text x="664.00" y="632.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="664.00" dy="0">extends</tspan></text>
+<path d="M880.00 670.00 L200.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M215.30 769.69 L200.00 765.00 M213.43 756.30 L200.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<path d="M880.00 670.00 L500.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M515.71 768.04 L500.00 765.00 M512.43 754.92 L500.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<path d="M880.00 670.00 L800.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M814.51 758.26 L800.00 765.00 M804.17 749.55 L800.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<path d="M880.00 670.00 L1080.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1069.80 752.67 L1080.00 765.00 M1064.00 764.89 L1080.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<path d="M880.00 670.00 L1395.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1381.97 755.72 L1395.00 765.00 M1379.51 769.02 L1395.00 765.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<path d="M500.00 865.00 L800.00 950.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M787.89 939.54 L800.00 950.00 M784.20 952.55 L800.00 950.00" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round"/>
+<text x="640.00" y="902.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start" ><tspan x="640.00" dy="0">seed/key</tspan></text>
+</svg>

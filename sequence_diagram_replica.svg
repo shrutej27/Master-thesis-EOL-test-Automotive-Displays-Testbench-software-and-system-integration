@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-19.27 -135.57 1941.27 2421.82" width="1941" height="2422">
+<rect x="-19.27" y="-135.57" width="1941.27" height="2421.82" fill="#ffffff"/>
+<path d="M705.00 64.00 L701.59 2175.81" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M882.00 64.00 L881.26 2177.81" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1127.00 64.00 L1129.65 2179.52" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1278.00 64.00 L1274.47 2178.64" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1488.00 64.00 L1489.76 2182.17" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1703.00 64.00 L1707.41 2185.70" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1832.00 64.00 L1832.00 2182.17" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<ellipse cx="40.00" cy="29.00" rx="9.00" ry="9.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.00 38.00 L40.00 60.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26.00 46.00 L54.00 46.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.00 60.00 L28.00 76.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.00 60.00 L52.00 76.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40.00" y="92.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="40.00" dy="0">PLC</tspan></text>
+<ellipse cx="40.00" cy="2189.00" rx="9.00" ry="9.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.00 2198.00 L40.00 2220.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26.00 2206.00 L54.00 2206.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.00 2220.00 L28.00 2236.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40.00 2220.00 L52.00 2236.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40.00" y="2252.35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="40.00" dy="0">PLC</tspan></text>
+<rect x="645.00" y="20.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="705.00" y="38.10" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="705.00" dy="0">PlcServer</tspan><tspan x="705.00" dy="16.25">(Thread 2)</tspan></text>
+<rect x="645.00" y="2180.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="705.00" y="2198.10" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="705.00" dy="0">PlcServer</tspan><tspan x="705.00" dy="16.25">(Thread 2)</tspan></text>
+<rect x="819.60" y="20.00" width="124.80" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="882.00" y="46.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="882.00" dy="0">AutoMeasSystem</tspan></text>
+<rect x="819.60" y="2180.00" width="124.80" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="882.00" y="2206.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="882.00" dy="0">AutoMeasSystem</tspan></text>
+<rect x="1067.00" y="20.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1127.00" y="46.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1127.00" dy="0">StateMachine</tspan></text>
+<rect x="1067.00" y="2180.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1127.00" y="2206.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1127.00" dy="0">StateMachine</tspan></text>
+<rect x="1218.00" y="20.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1278.00" y="46.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1278.00" dy="0">DUT</tspan></text>
+<rect x="1218.00" y="2180.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1278.00" y="2206.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1278.00" dy="0">DUT</tspan></text>
+<rect x="1386.00" y="20.00" width="204.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1488.00" y="38.10" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1488.00" dy="0">UdsClientDevice</tspan><tspan x="1488.00" dy="16.25">(Thread 4: TesterPresent)</tspan></text>
+<rect x="1386.00" y="2180.00" width="204.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1488.00" y="2198.10" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1488.00" dy="0">UdsClientDevice</tspan><tspan x="1488.00" dy="16.25">(Thread 4: TesterPresent)</tspan></text>
+<rect x="1643.00" y="20.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1703.00" y="46.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1703.00" dy="0">Prometheus</tspan></text>
+<rect x="1643.00" y="2180.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1703.00" y="2206.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1703.00" dy="0">Prometheus</tspan></text>
+<rect x="1772.00" y="20.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1832.00" y="46.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1832.00" dy="0">TempSensor</tspan></text>
+<rect x="1772.00" y="2180.00" width="120.00" height="44.00" fill="#ffffff" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1832.00" y="2206.23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle" ><tspan x="1832.00" dy="0">TempSensor</tspan></text>
+<path d="M40.00 120.00 L705.00 120.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 114.08 L705.00 120.00 M692.31 125.92 L705.00 120.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="112.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">TCP Connect → port 5006</tspan></text>
+<path d="M40.00 152.00 L705.00 152.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 146.08 L705.00 152.00 M692.31 157.92 L705.00 152.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="324.27" y="144.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="324.27" dy="0">SOT&amp;COM200&amp;PlantID&amp;Serial&amp;DrvType&amp;Date&amp;Time&amp;EOT</tspan></text>
+<path d="M705.00 184.00 L40.00 184.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 189.92 L40.00 184.00 M52.69 178.08 L40.00 184.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="176.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<path d="M705.00 216.00 L40.00 216.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 221.92 L40.00 216.00 M52.69 210.08 L40.00 216.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="342.87" y="208.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="342.87" dy="0">SOT&amp;RET8&amp;EOT</tspan></text>
+<path d="M40.00 248.00 L705.00 248.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 242.08 L705.00 248.00 M692.31 253.92 L705.00 248.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="240.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<rect x="570.90" y="280.00" width="268.20" height="25.00" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="705.00" y="296.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="705.00" dy="0">Session stored · status thread starts</tspan></text>
+<path d="M40.00 315.00 L705.00 315.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 309.08 L705.00 315.00 M692.31 320.92 L705.00 315.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="350.11" y="307.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="350.11" dy="0">SOT&amp;COM203&amp;EOT</tspan></text>
+<path d="M705.00 347.00 L40.00 347.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 352.92 L40.00 347.00 M52.69 341.08 L40.00 347.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="339.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<path d="M705.00 379.00 L882.00 379.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M869.31 373.08 L882.00 379.00 M869.31 384.92 L882.00 379.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="793.50" y="371.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="793.50" dy="0">_plc_start_eol_test(message)</tspan></text>
+<path d="M882.00 411.00 L1127.00 411.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1114.31 405.08 L1127.00 411.00 M1114.31 416.92 L1127.00 411.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1004.50" y="403.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1004.50" dy="0">transition_to(MeasuringTempState)</tspan></text>
+<path d="M1127.00 473.00 L1832.00 473.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1819.31 467.08 L1832.00 473.00 M1819.31 478.92 L1832.00 473.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1479.50" y="465.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1479.50" dy="0">measure()</tspan></text>
+<path d="M1832.00 505.00 L1127.00 505.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1139.69 510.92 L1127.00 505.00 M1139.69 499.08 L1127.00 505.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1479.50" y="497.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1479.50" dy="0">{temperature_celsius: float}</tspan></text>
+<rect x="18.00" y="443.00" width="1870.00" height="102.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="24.00" y="458.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start" ><tspan x="24.00" dy="0">loop  [Poll until temp ≥ 22°C (every 5s)]</tspan></text>
+<path d="M1127.00 555.00 L1187.00 555.00 L1187.00 575.00 L1127.00 575.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1139.69 580.92 L1127.00 575.00 M1139.69 569.08 L1127.00 575.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1193.00" y="568.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start" ><tspan x="1193.00" dy="0">transition_to(ConnectingState)</tspan></text>
+<path d="M1127.00 597.00 L1278.00 597.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1265.31 591.08 L1278.00 597.00 M1265.31 602.92 L1278.00 597.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1202.50" y="589.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1202.50" dy="0">unlock_ecu()</tspan></text>
+<path d="M1278.00 629.00 L1488.00 629.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1475.31 623.08 L1488.00 629.00 M1475.31 634.92 L1488.00 629.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1383.00" y="621.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1383.00" dy="0">unlock_security_access()</tspan></text>
+<rect x="1214.50" y="661.00" width="387.00" height="25.00" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1408.00" y="677.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1408.00" dy="0">change_session → request_seed → generate_key → send_key</tspan></text>
+<path d="M1488.00 696.00 L1278.00 696.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1290.69 701.92 L1278.00 696.00 M1290.69 690.08 L1278.00 696.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1383.00" y="688.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1383.00" dy="0">True</tspan></text>
+<path d="M1278.00 728.00 L1488.00 728.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1475.31 722.08 L1488.00 728.00 M1475.31 733.92 L1488.00 728.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1383.00" y="720.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1383.00" dy="0">start_persistent_tester(interval=0.5s)</tspan></text>
+<rect x="1228.10" y="760.00" width="439.80" height="25.00" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1448.00" y="776.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1448.00" dy="0">Thread 4 starts — TesterPresent every 500ms via connection_lock</tspan></text>
+<path d="M1127.00 795.00 L1187.00 795.00 L1187.00 815.00 L1127.00 815.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1139.69 820.92 L1127.00 815.00 M1139.69 809.08 L1127.00 815.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1193.00" y="808.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start" ><tspan x="1193.00" dy="0">transition_to(ColorTestingState)</tspan></text>
+<path d="M1127.00 867.00 L1488.00 867.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1475.31 861.08 L1488.00 867.00 M1475.31 872.92 L1488.00 867.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1307.50" y="859.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1307.50" dy="0">start_test_image(image_code, brightness)</tspan></text>
+<rect x="1383.60" y="899.00" width="208.80" height="55.00" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1488.00" y="915.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1488.00" dy="0">connection_lock acquired</tspan><tspan x="1488.00" dy="15.00">client.start_routine(0x02F0)</tspan><tspan x="1488.00" dy="15.00">connection_lock released</tspan></text>
+<rect x="1370.40" y="964.00" width="235.20" height="25.00" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1488.00" y="980.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1488.00" dy="0">time.sleep(0.1) — display settle</tspan></text>
+<path d="M1488.00 999.00 L1832.00 999.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1819.31 993.08 L1832.00 999.00 M1819.31 1004.92 L1832.00 999.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1660.00" y="991.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1660.00" dy="0">measure() via lock</tspan></text>
+<path d="M1488.00 1031.00 L1703.00 1031.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1690.31 1025.08 L1703.00 1031.00 M1690.31 1036.92 L1703.00 1031.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1595.50" y="1023.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1595.50" dy="0">measure() → Y, CIEx, CIEy, clip, noise</tspan></text>
+<path d="M1488.00 1063.00 L1127.00 1063.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1139.69 1068.92 L1127.00 1063.00 M1139.69 1057.08 L1127.00 1063.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1307.50" y="1055.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1307.50" dy="0">measurements dict</tspan></text>
+<path d="M1127.00 1095.00 L882.00 1095.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M894.69 1100.92 L882.00 1095.00 M894.69 1089.08 L882.00 1095.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1004.50" y="1087.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1004.50" dy="0">check_with_tolerance(color, side, measured)</tspan></text>
+<path d="M882.00 1127.00 L1127.00 1127.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1114.31 1121.08 L1127.00 1127.00 M1114.31 1132.92 L1127.00 1127.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1004.50" y="1119.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1004.50" dy="0">bool pass/fail</tspan></text>
+<path d="M1127.00 1159.00 L705.00 1159.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M717.69 1164.92 L705.00 1159.00 M717.69 1153.08 L705.00 1159.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="916.00" y="1151.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="916.00" dy="0">send_color_measurement(...)</tspan></text>
+<path d="M705.00 1191.00 L40.00 1191.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 1196.92 L40.00 1191.00 M52.69 1185.08 L40.00 1191.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="1183.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">SOT&amp;Measurement&amp;color&amp;Y&amp;CIEx&amp;CIEy&amp;clip&amp;noise&amp;temp&amp;EOT</tspan></text>
+<path d="M40.00 1223.00 L705.00 1223.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 1217.08 L705.00 1223.00 M692.31 1228.92 L705.00 1223.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="1215.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<rect x="18.00" y="837.00" width="1870.00" height="426.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="24.00" y="852.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start" ><tspan x="24.00" dy="0">loop  [For each color [white, red, green, blue, black]]</tspan></text>
+<path d="M1127.00 1273.00 L1187.00 1273.00 L1187.00 1293.00 L1127.00 1293.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1139.69 1298.92 L1127.00 1293.00 M1139.69 1287.08 L1127.00 1293.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1193.00" y="1286.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start" ><tspan x="1193.00" dy="0">transition_to(IdleState)</tspan></text>
+<path d="M1127.00 1315.00 L1278.00 1315.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1265.31 1309.08 L1278.00 1315.00 M1265.31 1320.92 L1278.00 1315.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1202.50" y="1307.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1202.50" dy="0">stop_persistent_tester()</tspan></text>
+<rect x="1271.00" y="1347.00" width="354.00" height="25.00" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1448.00" y="1363.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1448.00" dy="0">shutdown_event.set() → Thread 4 exits → join(2.0s)</tspan></text>
+<path d="M882.00 1382.00 L705.00 1382.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M717.69 1387.92 L705.00 1382.00 M717.69 1376.08 L705.00 1382.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="793.50" y="1374.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="793.50" dy="0">_test_result = PASSED</tspan></text>
+<path d="M705.00 1414.00 L882.00 1414.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M869.31 1408.08 L882.00 1414.00 M869.31 1419.92 L882.00 1414.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="793.50" y="1406.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="793.50" dy="0">set_status(OK)</tspan></text>
+<path d="M882.00 1446.00 L705.00 1446.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M717.69 1451.92 L705.00 1446.00 M717.69 1440.08 L705.00 1446.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="793.50" y="1438.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="793.50" dy="0">return __HANDLED__</tspan></text>
+<path d="M40.00 1478.00 L705.00 1478.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 1472.08 L705.00 1478.00 M692.31 1483.92 L705.00 1478.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="346.18" y="1470.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="346.18" dy="0">SOT&amp;COM201&amp;EOT</tspan></text>
+<path d="M705.00 1510.00 L40.00 1510.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 1515.92 L40.00 1510.00 M52.69 1504.08 L40.00 1510.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="1502.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<path d="M705.00 1542.00 L882.00 1542.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M869.31 1536.08 L882.00 1542.00 M869.31 1547.92 L882.00 1542.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="793.50" y="1534.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="793.50" dy="0">_plc_read_ivd(message)</tspan></text>
+<path d="M882.00 1574.00 L1127.00 1574.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1114.31 1568.08 L1127.00 1574.00 M1114.31 1579.92 L1127.00 1574.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1004.50" y="1566.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1004.50" dy="0">transition_to(IVDState)</tspan></text>
+<path d="M1127.00 1636.00 L1488.00 1636.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1475.31 1630.08 L1488.00 1636.00 M1475.31 1641.92 L1488.00 1636.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1307.50" y="1628.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1307.50" dy="0">read_single_ivd(did, name)</tspan></text>
+<path d="M1488.00 1668.00 L1127.00 1668.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<path d="M1139.69 1673.92 L1127.00 1668.00 M1139.69 1662.08 L1127.00 1668.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1307.50" y="1660.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1307.50" dy="0">(success, ivd_name, hex_data)</tspan></text>
+<path d="M1127.00 1700.00 L705.00 1700.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M717.69 1705.92 L705.00 1700.00 M717.69 1694.08 L705.00 1700.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="916.00" y="1692.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="916.00" dy="0">send_ivd_result(success) → RET8</tspan></text>
+<path d="M705.00 1732.00 L40.00 1732.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 1737.92 L40.00 1732.00 M52.69 1726.08 L40.00 1732.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="347.17" y="1724.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="347.17" dy="0">SOT&amp;RET8&amp;EOT</tspan></text>
+<path d="M40.00 1764.00 L705.00 1764.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 1758.08 L705.00 1764.00 M692.31 1769.92 L705.00 1764.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="1756.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<path d="M1127.00 1796.00 L705.00 1796.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M717.69 1801.92 L705.00 1796.00 M717.69 1790.08 L705.00 1796.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="916.00" y="1788.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="916.00" dy="0">send_ivd_data(ivd_name, hex_data)</tspan></text>
+<path d="M705.00 1828.00 L40.00 1828.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 1833.92 L40.00 1828.00 M52.69 1822.08 L40.00 1828.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="349.80" y="1820.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="349.80" dy="0">SOT&amp;ECUIVD&amp;HexData&amp;EOT</tspan></text>
+<path d="M40.00 1860.00 L705.00 1860.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 1854.08 L705.00 1860.00 M692.31 1865.92 L705.00 1860.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="1852.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<rect x="18.00" y="1606.00" width="1870.00" height="294.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="24.00" y="1621.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start" ><tspan x="24.00" dy="0">loop  [For each IVD DID [ECU, SW, SwBootloader, Swassembly, SwSubcontroller]]</tspan></text>
+<path d="M45.28 1907.36 L705.00 1910.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.34 1904.03 L705.00 1910.00 M692.29 1915.87 L705.00 1910.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="317.56" y="1901.69" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14.368709349493109" fill="#1e1e1e" text-anchor="middle" ><tspan x="317.56" dy="0">SOT&amp;COM202&amp;EOT</tspan></text>
+<path d="M705.00 1942.00 L40.00 1942.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 1947.92 L40.00 1942.00 M52.69 1936.08 L40.00 1942.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="1934.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<path d="M705.00 1974.00 L882.00 1974.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M869.31 1968.08 L882.00 1974.00 M869.31 1979.92 L882.00 1974.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="793.50" y="1966.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="793.50" dy="0">_plc_stripe_image(message)</tspan></text>
+<path d="M882.00 2006.00 L1127.00 2006.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1114.31 2000.08 L1127.00 2006.00 M1114.31 2011.92 L1127.00 2006.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1004.50" y="1998.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1004.50" dy="0">transition_to(StripeImageState)</tspan></text>
+<path d="M1127.00 2038.00 L1488.00 2038.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1475.31 2032.08 L1488.00 2038.00 M1475.31 2043.92 L1488.00 2038.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="1307.50" y="2030.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="1307.50" dy="0">display stripe image (image_code 0x2E)</tspan></text>
+<path d="M1127.00 2070.00 L705.00 2070.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M717.69 2075.92 L705.00 2070.00 M717.69 2064.08 L705.00 2070.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="916.00" y="2062.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="916.00" dy="0">internal RET8 send</tspan></text>
+<path d="M705.00 2102.00 L40.00 2102.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.69 2107.92 L40.00 2102.00 M52.69 2096.08 L40.00 2102.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="2094.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">SOT&amp;RET8&amp;EOT</tspan></text>
+<path d="M40.00 2134.00 L705.00 2134.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692.31 2128.08 L705.00 2134.00 M692.31 2139.92 L705.00 2134.00" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round"/>
+<text x="372.50" y="2126.40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle" ><tspan x="372.50" dy="0">ACK</tspan></text>
+<path d="M40.00 90.00 L39.65 2167.29" fill="none" stroke="#1e1e1e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+<text x="10.73" y="-62.39" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="45.453419636155196" fill="#1e1e1e" text-anchor="start" ><tspan x="10.73" dy="0">Sequence Diagram - EOL test </tspan></text>
+</svg>
