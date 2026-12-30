@@ -8,6 +8,12 @@ Developed as a Master's thesis in the **Smart Energy Systems** programme at **Ho
 
 ## Test Demo
 
+**Testbench overview**
+
+[![Wide view of the EOL testbench, laptop and monitor](EOL-Testbench.gif)](https://github.com/shrutej27/Master-thesis-EOL-test-Automotive-Displays-Testbench-software-and-system-integration/raw/refs/heads/main/EOL-Test.mp4)
+
+**Display test close-up**
+
 [![Automotive display cycling through EOL test patterns](EOL-Test.gif)](https://github.com/shrutej27/Master-thesis-EOL-test-Automotive-Displays-Testbench-software-and-system-integration/raw/refs/heads/main/EOL-Test.mp4)
 
 [Watch or download the full-resolution demo (MP4, 7.48 MB)](https://github.com/shrutej27/Master-thesis-EOL-test-Automotive-Displays-Testbench-software-and-system-integration/raw/refs/heads/main/EOL-Test.mp4)
