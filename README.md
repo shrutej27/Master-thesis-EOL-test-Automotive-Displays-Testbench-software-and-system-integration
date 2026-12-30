@@ -8,11 +8,9 @@ Developed as a Master's thesis in the **Smart Energy Systems** programme at **Ho
 
 ## Test Demo
 
-<video src="EOL-Test.mp4" controls width="720">
-  Your browser does not support embedded video. Download the demo here: [EOL-Test.mp4](EOL-Test.mp4)
-</video>
+[![Automotive display cycling through EOL test patterns](EOL-Test.gif)](https://github.com/shrutej27/Master-thesis-EOL-test-Automotive-Displays-Testbench-software-and-system-integration/raw/refs/heads/main/EOL-Test.mp4)
 
-📹 **Demo video:** [EOL-Test.mp4](EOL-Test.mp4)
+[Watch or download the full-resolution demo (MP4, 7.48 MB)](https://github.com/shrutej27/Master-thesis-EOL-test-Automotive-Displays-Testbench-software-and-system-integration/raw/refs/heads/main/EOL-Test.mp4)
 
 ---
 
